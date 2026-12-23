@@ -1,5 +1,5 @@
 #!/bin/bash
-# Deja el servidor actualizando la web de DO-IT-3D sola desde GitHub, cada 1 minuto.
+# Deja el servidor actualizando la web de DO-IT-3D sola desde GitHub, cada 15 segundos.
 # Se corre una sola vez. No toca Ginebra, Jellyfin ni ningun otro servicio:
 # solo copia archivos a la carpeta que ya sirve el contenedor doiten3d-web (puerto 3648).
 set -e
@@ -26,11 +26,13 @@ chmod -R a+rX "$HTML"
 EOF
 chmod 755 /usr/local/bin/doiten3d-actualizar
 
-echo "* * * * * root /usr/local/bin/doiten3d-actualizar >/var/log/doiten3d-actualizar.log 2>&1" > /etc/cron.d/doiten3d-web
+# cada 15 segundos (cron no baja de 1 minuto, así que se escalona); flock evita que dos se pisen
+C="flock -n /run/doiten3d-actualizar.lock /usr/local/bin/doiten3d-actualizar >/var/log/doiten3d-actualizar.log 2>&1"
+printf '%s\n' "* * * * * root $C" "* * * * * root sleep 15; $C" "* * * * * root sleep 30; $C" "* * * * * root sleep 45; $C" > /etc/cron.d/doiten3d-web
 chmod 644 /etc/cron.d/doiten3d-web
 
 /usr/local/bin/doiten3d-actualizar
-echo "Listo. La web se actualiza sola cada 1 minuto desde GitHub."
+echo "Listo. La web se actualiza sola cada 15 segundos desde GitHub."
 curl -s -o /dev/null -w "pagina: HTTP %{http_code}\n" http://localhost:3648/
 curl -s -o /dev/null -w "video:  HTTP %{http_code}\n" http://localhost:3648/videos/fidgets.mp4
 curl -s -o /dev/null -w "logos:  HTTP %{http_code}\n" http://localhost:3648/marcas/mushu.png
