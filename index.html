@@ -1497,9 +1497,10 @@ html{overflow-x:hidden;overflow-x:clip}
   requestAnimationFrame(frame);
 })();
 </script>
+<script src="sorteo/datos.js"></script>
 <script>
 /* Sorteo: números ocupados (se actualiza con cada venta) */
-const SORTEO_OCUPADOS=[7,23,27,28,34,36,62,65,71,81];
+const SORTEO_OCUPADOS=window.SORTEO_OCUPADOS||[];
 (function(){
   const sec=document.getElementById('sorteo');if(!sec)return;
   const hasta=new Date(sec.dataset.hasta+'T00:00:00-03:00');

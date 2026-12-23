@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sorteo de fin de año · DO-IT-3D</title>
+<meta name="description" content="Sorteo de fin de año de DO-IT-3D: champagne, vino, sidra, llaveros y Mystery Box 3D. Sorteamos el 30 de diciembre por la Quiniela Nacional nocturna.">
+<meta property="og:title" content="¡Gran sorteo de DO-IT-3D!">
+<meta property="og:description" content="30 de diciembre · 21 h. Mirá los números libres y elegí el tuyo.">
+<meta property="og:image" content="https://www.doiten3d.com.ar/sorteo/flyer.jpg">
+<meta property="og:url" content="https://www.doiten3d.com.ar/sorteo/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#001f3f">
+<script defer src="https://fotos.doiten3d.com.ar/umami/script.js" data-website-id="f76118f5-8d6e-45b3-a74c-45d5e826bf03"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patua+One&family=Baloo+Paaji+2:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3fafb;          /* blanco con un toque turquesa */
+  --surface:#ffffff;
+  --ink:#001f3f;         /* azul noche de la marca */
+  --muted:#3d5670;
+  --turq:#1ebbd7;        /* fondo del logo */
+  --turq-ink:#0e8aa1;    /* turquesa para texto sobre claro */
+  --naranja:#e68b3a;     /* tuerca del logo */
+  --naranja-deep:#a85a17;
+  --line:#cfe6ea;
+  --band:#1ebbd7;        /* banda de marca: igual en ambos temas */
+  --band-ink:#001f3f;
+  --f-display:"Patua One","Rockwell","Georgia",serif;
+  --f-body:"Baloo Paaji 2","Trebuchet MS",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#001a33;--surface:#062a4c;--ink:#eaf7fa;--muted:#a3bfd2;--turq-ink:#4fd3ea;--line:#15406a;--naranja-deep:#7a3f0c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#001a33;--surface:#062a4c;--ink:#eaf7fa;--muted:#a3bfd2;--turq-ink:#4fd3ea;--line:#15406a;--naranja-deep:#7a3f0c;color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#00152b}
+body{margin:0;min-height:100vh;background:radial-gradient(80% 50% at 50% 0%,#0d4f7f,transparent 70%),#00152b;color:#fff;font-family:var(--f-body);font-size:18px;line-height:1.5}
+h1,h2{font-family:var(--f-display);font-weight:400;line-height:1.02;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 28px max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 4px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:24px;color:#fff;text-decoration:none}
+.brand svg{width:38px;height:34px}
+.top a.ig{color:#7fd8ea;text-decoration:none;font-weight:700}
+.volver{display:flex;justify-content:center;margin-top:22px}
+.volver a{font-family:var(--f-display);font-size:19px;color:#001f3f;background:#fff;border-radius:99px;padding:9px 24px 11px;text-decoration:none;box-shadow:0 5px 0 var(--turq)}
+.volver a:hover{transform:translateY(-2px)}
+/* sorteo de fin de año */
+.sorteo{padding-block:34px 10px}
+.sor-card{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:center;background:radial-gradient(90% 70% at 15% 0%,#0d4f7f,transparent 70%),#001f3f;color:#fff;border-radius:30px;padding:34px 36px;position:relative;overflow:hidden}
+.sor-card > div{min-width:0}
+.sor-eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7fd8ea;margin:0 0 6px}
+.sor-card h2{font-size:clamp(40px,5.4vw,64px);color:#fff;margin:0}
+.sor-card h2 span{color:var(--naranja)}
+.sor-fecha{display:inline-block;margin:14px 0 6px;background:var(--turq);color:#001f3f;font-weight:700;font-size:18px;border-radius:99px;padding:5px 18px 3px}
+.sor-quini{margin:0 0 12px;font-size:16px;line-height:1.35;color:#cfe9f0;max-width:44ch}
+.sor-quini b{color:#fff}
+.sor-cuenta{display:flex;gap:8px;margin:0 0 18px}
+.sor-cuenta div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;min-width:66px;padding:6px 8px 4px;text-align:center}
+.sor-cuenta b{display:block;font-family:var(--f-display);font-weight:400;font-size:34px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.sor-cuenta span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7fd8ea}
+.sor-ya{margin:0 0 18px;font-family:var(--f-display);font-size:22px;color:#f3c24f}
+.sor-premios{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sor-premios li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:9px 14px}
+.sor-premios b{font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.1;display:block}
+.sor-premios small{font-size:15px;color:#cfe9f0}
+.sor-med{width:40px;height:35px;display:grid;place-items:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);font-family:var(--f-display);font-size:19px;color:#001f3f}
+.sor-p1 .sor-med{background:#f3c24f}.sor-p2 .sor-med{background:#cfd8e3}.sor-p3 .sor-med{background:#d9894e}
+.sor-p1 b{color:#f3c24f}
+.sor-precios{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.sor-precios span{background:#fff;color:#001f3f;border-radius:14px;padding:6px 14px 4px;font-weight:700;font-size:16px}
+.sor-precios span b{font-family:var(--f-display);font-weight:400;font-size:22px}
+.sor-precios .promo{background:var(--naranja);color:#fff}
+.sor-alias{margin-top:14px;font-size:16px;color:#cfe9f0}
+.sor-alias b{font-family:var(--f-display);font-weight:400;font-size:24px;color:#fff;user-select:all}
+.sor-legal{margin:12px 0 0;font-size:12.5px;color:rgba(255,255,255,.55)}
+.sor-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.sor-quedan{font-size:17px;color:#cfe9f0}
+.sor-quedan b{font-family:var(--f-display);font-weight:400;font-size:28px;color:#fff}
+.sor-ley{display:flex;gap:14px;font-size:14px;color:#cfe9f0}
+.sor-ley i{display:inline-block;width:13px;height:13px;border-radius:4px;vertical-align:-1px;margin-right:5px}
+.sor-ley .l i{background:#fff}.sor-ley .o i{background:var(--naranja)}
+.sor-grilla{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.sor-n{aspect-ratio:1;display:grid;place-items:center;border-radius:9px;font-family:var(--f-display);font-size:clamp(13px,1.7vw,18px);text-decoration:none;transition:transform .15s cubic-bezier(.3,1.8,.5,1)}
+a.sor-n{background:#fff;color:#001f3f}
+a.sor-n:hover{transform:scale(1.15);background:var(--turq)}
+a.sor-n:focus-visible{outline:3px solid var(--naranja);outline-offset:2px}
+span.sor-n{background:var(--naranja);color:rgba(255,255,255,.75);text-decoration:line-through;text-decoration-thickness:2px}
+.sor-tip{margin:10px 0 0;font-size:14.5px;color:#cfe9f0;text-align:center}
+@media (max-width:760px){.sor-card{grid-template-columns:1fr;padding:24px 18px;gap:22px}.sor-grilla{gap:4px}.sor-n{border-radius:7px}}
+
+.sorteo.sola{padding-top:14px}
+.sorteo.sola .sor-card{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 60px rgba(0,0,0,.35)}
+.fin{text-align:center;padding:60px 0}
+.fin h1{font-size:clamp(40px,6vw,64px)}
+.fin p{color:#cfe9f0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 100 88" aria-hidden="true"><path fill-rule="evenodd" fill="#e68b3a" d="M25 0H75L100 44L75 88H25L0 44Z M50 21a23 23 0 1 0 0.01 0Z"/></svg>DO-IT-3D</a>
+    <a class="ig" href="https://www.instagram.com/doiten3d/" target="_blank" rel="noopener">@doiten3d</a>
+  </header>
+  <main>
+    <section id="sorteo" class="sorteo sola" data-hasta="2026-12-31" aria-labelledby="sorteoTit">
+      <div class="sor-card">
+        <div>
+          <p class="sor-eyebrow">Sorteo de fin de año</p>
+          <h2 id="sorteoTit">¡Gran <span>sorteo!</span></h2>
+          <div class="sor-fecha">30 de diciembre · 21 h</div>
+          <p class="sor-quini">Por la <b>Quiniela Nacional nocturna</b></p>
+          <div class="sor-cuenta" id="sorCuenta" aria-live="off"><div><b id="cdD">0</b><span>días</span></div><div><b id="cdH">00</b><span>horas</span></div><div><b id="cdM">00</b><span>min</span></div><div><b id="cdS">00</b><span>seg</span></div></div>
+          <p class="sor-ya" id="sorYa" hidden>¡Hoy sorteamos! Seguí la Quiniela Nacional nocturna de las 21 h.</p>
+          <ul class="sor-premios">
+            <li class="sor-p1"><span class="sor-med">1°</span><span><b>Caja de champagne</b><small>+ 100 llaveros + Mystery Box 3D</small></span></li>
+            <li class="sor-p2"><span class="sor-med">2°</span><span><b>Caja de vino</b><small>+ 50 llaveros + Mystery Box 3D</small></span></li>
+            <li class="sor-p3"><span class="sor-med">3°</span><span><b>Caja de sidra</b><small>+ Mystery Box 3D</small></span></li>
+          </ul>
+          <div class="sor-precios"><span>1 número <b>$30.000</b></span><span class="promo">2 números <b>$50.000</b></span></div>
+          <p class="sor-alias">Alias para transferir: <b>Ferlito.mp</b></p>
+          <p class="sor-legal">Beber con moderación. Prohibida la venta de alcohol a menores de 18 años.</p>
+        </div>
+        <div>
+          <div class="sor-top">
+            <p class="sor-quedan" id="sorQuedan">Quedan <b>100</b> de 100</p>
+            <p class="sor-ley"><span class="l"><i></i>Libre</span><span class="o"><i></i>Ocupado</span></p>
+          </div>
+          <div class="sor-grilla" id="sorGrilla" role="list" aria-label="Números del sorteo"></div>
+          <p class="sor-tip">Tocá un número libre para pedirlo por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="fin" id="sorFin" hidden><h1>¡Ya sorteamos!</h1><p>Gracias a todos por participar. Seguinos en Instagram para ver a los ganadores.</p></div>
+    <div class="volver"><a href="../">Ver la web de DO-IT-3D →</a></div>
+  </main>
+</div>
+<script src="datos.js"></script>
+<script>
+/* Sorteo: números ocupados (se actualiza con cada venta) */
+const SORTEO_OCUPADOS=window.SORTEO_OCUPADOS||[];
+(function(){
+  const sec=document.getElementById('sorteo');if(!sec)return;
+  const hasta=new Date(sec.dataset.hasta+'T00:00:00-03:00');
+  if(Date.now()>=hasta.getTime()){sec.hidden=true;return}
+  const g=document.getElementById('sorGrilla'),oc=new Set(SORTEO_OCUPADOS);
+  for(let n=1;n<=100;n++){
+    let el;
+    if(oc.has(n)){el=document.createElement('span');el.setAttribute('aria-label','Número '+n+', ocupado')}
+    else{el=document.createElement('a');el.href='https://wa.me/541141911885?text='+encodeURIComponent('Hola DO-IT-3D! Quiero el número '+n+' del sorteo');el.target='_blank';el.rel='noopener';el.setAttribute('aria-label','Número '+n+', libre: pedirlo')}
+    el.className='sor-n';el.setAttribute('role','listitem');el.textContent=n;g.appendChild(el);
+  }
+  document.getElementById('sorQuedan').innerHTML='Quedan <b>'+(100-oc.size)+'</b> de 100';
+  // cuenta regresiva al sorteo: 30/12 21:00 hora argentina
+  const meta=new Date('2026-12-30T21:00:00-03:00').getTime(),$=id=>document.getElementById(id),dos=n=>String(n).padStart(2,'0');
+  const cuenta=$('sorCuenta'),ya=$('sorYa');let tm;
+  function tic(){
+    const r=meta-Date.now();
+    if(r<=0){cuenta.hidden=true;ya.hidden=false;ya.textContent=Date.now()<meta+3*3600e3?'¡Estamos sorteando! Mirá la Quiniela Nacional nocturna de las 21 h.':'¡Ya sorteamos! Gracias a todos por participar.';clearInterval(tm);return}
+    const s=Math.floor(r/1000);$('cdD').textContent=Math.floor(s/86400);$('cdH').textContent=dos(Math.floor(s%86400/3600));$('cdM').textContent=dos(Math.floor(s%3600/60));$('cdS').textContent=dos(s%60);
+    if(Date.now()>=new Date('2026-12-30T00:00:00-03:00').getTime()&&ya.hidden){ya.hidden=false}
+  }
+  tic();tm=setInterval(tic,1000);
+})();
+</script>
+<script>
+(function(){const s=document.getElementById('sorteo');if(s&&s.hidden)document.getElementById('sorFin').hidden=false})();
+</script>
+</body>
+</html>
