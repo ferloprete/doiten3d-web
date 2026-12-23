@@ -1498,7 +1498,7 @@ const SORTEO_OCUPADOS=[7,23,27,28,34,36,62,65,71,81];
   for(let n=1;n<=100;n++){
     let el;
     if(oc.has(n)){el=document.createElement('span');el.setAttribute('aria-label','Número '+n+', ocupado')}
-    else{el=document.createElement('a');el.href='https://wa.me/541131825636?text='+encodeURIComponent('Hola DO-IT-3D! Quiero el número '+n+' del sorteo');el.target='_blank';el.rel='noopener';el.setAttribute('aria-label','Número '+n+', libre: pedirlo')}
+    else{el=document.createElement('a');el.href='https://wa.me/541141911885?text='+encodeURIComponent('Hola DO-IT-3D! Quiero el número '+n+' del sorteo');el.target='_blank';el.rel='noopener';el.setAttribute('aria-label','Número '+n+', libre: pedirlo')}
     el.className='sor-n';el.setAttribute('role','listitem');el.textContent=n;g.appendChild(el);
   }
   document.getElementById('sorQuedan').innerHTML='Quedan <b>'+(100-oc.size)+'</b> de 100';
