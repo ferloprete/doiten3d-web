@@ -287,7 +287,14 @@ a.reel{text-decoration:none}
 .sor-eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7fd8ea;margin:0 0 6px}
 .sor-card h2{font-size:clamp(40px,5.4vw,64px);color:#fff;margin:0}
 .sor-card h2 span{color:var(--naranja)}
-.sor-fecha{display:inline-block;margin:14px 0 18px;background:var(--turq);color:#001f3f;font-weight:700;font-size:18px;border-radius:99px;padding:5px 18px 3px}
+.sor-fecha{display:inline-block;margin:14px 0 6px;background:var(--turq);color:#001f3f;font-weight:700;font-size:18px;border-radius:99px;padding:5px 18px 3px}
+.sor-quini{margin:0 0 12px;font-size:16px;color:#cfe9f0}
+.sor-quini b{color:#fff}
+.sor-cuenta{display:flex;gap:8px;margin:0 0 18px}
+.sor-cuenta div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;min-width:66px;padding:6px 8px 4px;text-align:center}
+.sor-cuenta b{display:block;font-family:var(--f-display);font-weight:400;font-size:34px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.sor-cuenta span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7fd8ea}
+.sor-ya{margin:0 0 18px;font-family:var(--f-display);font-size:22px;color:#f3c24f}
 .sor-premios{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .sor-premios li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:9px 14px}
 .sor-premios b{font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.1;display:block}
@@ -475,7 +482,10 @@ html{overflow-x:hidden;overflow-x:clip}
         <div>
           <p class="sor-eyebrow">Sorteo de fin de año</p>
           <h2 id="sorteoTit">¡Gran <span>sorteo!</span></h2>
-          <div class="sor-fecha">Sorteamos el 30 de diciembre</div>
+          <div class="sor-fecha">30 de diciembre · 21 h</div>
+          <p class="sor-quini">Por la <b>Quiniela Nacional nocturna</b></p>
+          <div class="sor-cuenta" id="sorCuenta" aria-live="off"><div><b id="cdD">0</b><span>días</span></div><div><b id="cdH">00</b><span>horas</span></div><div><b id="cdM">00</b><span>min</span></div><div><b id="cdS">00</b><span>seg</span></div></div>
+          <p class="sor-ya" id="sorYa" hidden>¡Hoy sorteamos! Seguí la Quiniela Nacional nocturna de las 21 h.</p>
           <ul class="sor-premios">
             <li class="sor-p1"><span class="sor-med">1°</span><span><b>Caja de champagne</b><small>+ 100 llaveros + Mystery Box 3D</small></span></li>
             <li class="sor-p2"><span class="sor-med">2°</span><span><b>Caja de vino</b><small>+ 50 llaveros + Mystery Box 3D</small></span></li>
@@ -1502,6 +1512,16 @@ const SORTEO_OCUPADOS=[7,23,27,28,34,36,62,65,71,81];
     el.className='sor-n';el.setAttribute('role','listitem');el.textContent=n;g.appendChild(el);
   }
   document.getElementById('sorQuedan').innerHTML='Quedan <b>'+(100-oc.size)+'</b> de 100';
+  // cuenta regresiva al sorteo: 30/12 21:00 hora argentina
+  const meta=new Date('2026-12-30T21:00:00-03:00').getTime(),$=id=>document.getElementById(id),dos=n=>String(n).padStart(2,'0');
+  const cuenta=$('sorCuenta'),ya=$('sorYa');let tm;
+  function tic(){
+    const r=meta-Date.now();
+    if(r<=0){cuenta.hidden=true;ya.hidden=false;ya.textContent=Date.now()<meta+3*3600e3?'¡Estamos sorteando! Mirá la Quiniela Nacional nocturna de las 21 h.':'¡Ya sorteamos! Gracias a todos por participar.';clearInterval(tm);return}
+    const s=Math.floor(r/1000);$('cdD').textContent=Math.floor(s/86400);$('cdH').textContent=dos(Math.floor(s%86400/3600));$('cdM').textContent=dos(Math.floor(s%3600/60));$('cdS').textContent=dos(s%60);
+    if(Date.now()>=new Date('2026-12-30T00:00:00-03:00').getTime()&&ya.hidden){ya.hidden=false}
+  }
+  tic();tm=setInterval(tic,1000);
 })();
 </script>
 </body>
