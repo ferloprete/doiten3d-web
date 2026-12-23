@@ -1497,7 +1497,7 @@ html{overflow-x:hidden;overflow-x:clip}
   requestAnimationFrame(frame);
 })();
 </script>
-<script src="sorteo/datos.js"></script>
+<script>document.write('<script src="sorteo/datos.js?t='+Date.now()+'"><\/script>')</script>
 <script>
 /* Sorteo: números ocupados (se actualiza con cada venta) */
 const SORTEO_OCUPADOS=window.SORTEO_OCUPADOS||[];

@@ -144,7 +144,7 @@ span.sor-n{background:var(--naranja);color:rgba(255,255,255,.75);text-decoration
     <div class="volver"><a href="../">Ver la web de DO-IT-3D →</a></div>
   </main>
 </div>
-<script src="datos.js"></script>
+<script>document.write('<script src="datos.js?t='+Date.now()+'"><\/script>')</script>
 <script>
 /* Sorteo: números ocupados (se actualiza con cada venta) */
 const SORTEO_OCUPADOS=window.SORTEO_OCUPADOS||[];
