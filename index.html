@@ -280,6 +280,43 @@ a.reel{text-decoration:none}
 .pinta-btn:focus-visible{outline:3px solid var(--naranja);outline-offset:2px}
 .pinta-cta{font-size:19px;padding:9px 20px 11px}
 
+/* sorteo de fin de año */
+.sorteo{padding-block:34px 10px}
+.sor-card{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:center;background:radial-gradient(90% 70% at 15% 0%,#0d4f7f,transparent 70%),#001f3f;color:#fff;border-radius:30px;padding:34px 36px;position:relative;overflow:hidden}
+.sor-card > div{min-width:0}
+.sor-eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7fd8ea;margin:0 0 6px}
+.sor-card h2{font-size:clamp(40px,5.4vw,64px);color:#fff;margin:0}
+.sor-card h2 span{color:var(--naranja)}
+.sor-fecha{display:inline-block;margin:14px 0 18px;background:var(--turq);color:#001f3f;font-weight:700;font-size:18px;border-radius:99px;padding:5px 18px 3px}
+.sor-premios{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sor-premios li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:9px 14px}
+.sor-premios b{font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.1;display:block}
+.sor-premios small{font-size:15px;color:#cfe9f0}
+.sor-med{width:40px;height:35px;display:grid;place-items:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);font-family:var(--f-display);font-size:19px;color:#001f3f}
+.sor-p1 .sor-med{background:#f3c24f}.sor-p2 .sor-med{background:#cfd8e3}.sor-p3 .sor-med{background:#d9894e}
+.sor-p1 b{color:#f3c24f}
+.sor-precios{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.sor-precios span{background:#fff;color:#001f3f;border-radius:14px;padding:6px 14px 4px;font-weight:700;font-size:16px}
+.sor-precios span b{font-family:var(--f-display);font-weight:400;font-size:22px}
+.sor-precios .promo{background:var(--naranja);color:#fff}
+.sor-alias{margin-top:14px;font-size:16px;color:#cfe9f0}
+.sor-alias b{font-family:var(--f-display);font-weight:400;font-size:24px;color:#fff;user-select:all}
+.sor-legal{margin:12px 0 0;font-size:12.5px;color:rgba(255,255,255,.55)}
+.sor-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.sor-quedan{font-size:17px;color:#cfe9f0}
+.sor-quedan b{font-family:var(--f-display);font-weight:400;font-size:28px;color:#fff}
+.sor-ley{display:flex;gap:14px;font-size:14px;color:#cfe9f0}
+.sor-ley i{display:inline-block;width:13px;height:13px;border-radius:4px;vertical-align:-1px;margin-right:5px}
+.sor-ley .l i{background:#fff}.sor-ley .o i{background:var(--naranja)}
+.sor-grilla{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.sor-n{aspect-ratio:1;display:grid;place-items:center;border-radius:9px;font-family:var(--f-display);font-size:clamp(13px,1.7vw,18px);text-decoration:none;transition:transform .15s cubic-bezier(.3,1.8,.5,1)}
+a.sor-n{background:#fff;color:#001f3f}
+a.sor-n:hover{transform:scale(1.15);background:var(--turq)}
+a.sor-n:focus-visible{outline:3px solid var(--naranja);outline-offset:2px}
+span.sor-n{background:var(--naranja);color:rgba(255,255,255,.75);text-decoration:line-through;text-decoration-thickness:2px}
+.sor-tip{margin:10px 0 0;font-size:14.5px;color:#cfe9f0;text-align:center}
+@media (max-width:760px){.sor-card{grid-template-columns:1fr;padding:24px 18px;gap:22px}.sor-grilla{gap:4px}.sor-n{border-radius:7px}}
+
 /* pasos */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
@@ -432,6 +469,32 @@ html{overflow-x:hidden;overflow-x:clip}
         </div>
       </div>
     </div>
+
+    <section id="sorteo" class="sorteo" data-hasta="2026-12-31" aria-labelledby="sorteoTit">
+      <div class="sor-card">
+        <div>
+          <p class="sor-eyebrow">Sorteo de fin de año</p>
+          <h2 id="sorteoTit">¡Gran <span>sorteo!</span></h2>
+          <div class="sor-fecha">Sorteamos el 30 de diciembre</div>
+          <ul class="sor-premios">
+            <li class="sor-p1"><span class="sor-med">1°</span><span><b>Caja de champagne</b><small>+ 100 llaveros + Mystery Box 3D</small></span></li>
+            <li class="sor-p2"><span class="sor-med">2°</span><span><b>Caja de vino</b><small>+ 50 llaveros + Mystery Box 3D</small></span></li>
+            <li class="sor-p3"><span class="sor-med">3°</span><span><b>Caja de sidra</b><small>+ Mystery Box 3D</small></span></li>
+          </ul>
+          <div class="sor-precios"><span>1 número <b>$30.000</b></span><span class="promo">2 números <b>$50.000</b></span></div>
+          <p class="sor-alias">Alias para transferir: <b>Ferlito.mp</b></p>
+          <p class="sor-legal">Beber con moderación. Prohibida la venta de alcohol a menores de 18 años.</p>
+        </div>
+        <div>
+          <div class="sor-top">
+            <p class="sor-quedan" id="sorQuedan">Quedan <b>100</b> de 100</p>
+            <p class="sor-ley"><span class="l"><i></i>Libre</span><span class="o"><i></i>Ocupado</span></p>
+          </div>
+          <div class="sor-grilla" id="sorGrilla" role="list" aria-label="Números del sorteo"></div>
+          <p class="sor-tip">Tocá un número libre para pedirlo por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
 
     <section id="trabajos">
       <div class="head">
@@ -1422,6 +1485,23 @@ html{overflow-x:hidden;overflow-x:clip}
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
+})();
+</script>
+<script>
+/* Sorteo: números ocupados (se actualiza con cada venta) */
+const SORTEO_OCUPADOS=[7,23,27,28,34,36,62,65,71,81];
+(function(){
+  const sec=document.getElementById('sorteo');if(!sec)return;
+  const hasta=new Date(sec.dataset.hasta+'T00:00:00-03:00');
+  if(Date.now()>=hasta.getTime()){sec.hidden=true;return}
+  const g=document.getElementById('sorGrilla'),oc=new Set(SORTEO_OCUPADOS);
+  for(let n=1;n<=100;n++){
+    let el;
+    if(oc.has(n)){el=document.createElement('span');el.setAttribute('aria-label','Número '+n+', ocupado')}
+    else{el=document.createElement('a');el.href='https://wa.me/541131825636?text='+encodeURIComponent('Hola DO-IT-3D! Quiero el número '+n+' del sorteo');el.target='_blank';el.rel='noopener';el.setAttribute('aria-label','Número '+n+', libre: pedirlo')}
+    el.className='sor-n';el.setAttribute('role','listitem');el.textContent=n;g.appendChild(el);
+  }
+  document.getElementById('sorQuedan').innerHTML='Quedan <b>'+(100-oc.size)+'</b> de 100';
 })();
 </script>
 </body>
