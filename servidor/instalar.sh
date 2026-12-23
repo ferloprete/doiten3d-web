@@ -26,7 +26,7 @@ chmod -R a+rX "$HTML"
 EOF
 chmod 755 /usr/local/bin/doiten3d-actualizar
 
-echo "*/5 * * * * root /usr/local/bin/doiten3d-actualizar >/var/log/doiten3d-actualizar.log 2>&1" > /etc/cron.d/doiten3d-web
+echo "* * * * * root /usr/local/bin/doiten3d-actualizar >/var/log/doiten3d-actualizar.log 2>&1" > /etc/cron.d/doiten3d-web
 chmod 644 /etc/cron.d/doiten3d-web
 
 /usr/local/bin/doiten3d-actualizar
