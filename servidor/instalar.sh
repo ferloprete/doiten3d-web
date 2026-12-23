@@ -1,5 +1,5 @@
 #!/bin/bash
-# Deja el servidor actualizando la web de DO-IT-3D sola desde GitHub, cada 5 minutos.
+# Deja el servidor actualizando la web de DO-IT-3D sola desde GitHub, cada 1 minuto.
 # Se corre una sola vez. No toca Ginebra, Jellyfin ni ningun otro servicio:
 # solo copia archivos a la carpeta que ya sirve el contenedor doiten3d-web (puerto 3648).
 set -e
@@ -30,7 +30,7 @@ echo "* * * * * root /usr/local/bin/doiten3d-actualizar >/var/log/doiten3d-actua
 chmod 644 /etc/cron.d/doiten3d-web
 
 /usr/local/bin/doiten3d-actualizar
-echo "Listo. La web se actualiza sola cada 5 minutos desde GitHub."
+echo "Listo. La web se actualiza sola cada 1 minuto desde GitHub."
 curl -s -o /dev/null -w "pagina: HTTP %{http_code}\n" http://localhost:3648/
 curl -s -o /dev/null -w "video:  HTTP %{http_code}\n" http://localhost:3648/videos/fidgets.mp4
 curl -s -o /dev/null -w "logos:  HTTP %{http_code}\n" http://localhost:3648/marcas/mushu.png
