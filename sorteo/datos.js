@@ -1,2 +1,2 @@
 /* Números del sorteo ya vendidos. Se actualiza con cada venta. */
-window.SORTEO_OCUPADOS=[3,7,8,13,17,19,21,22,23,26,27,28,29,34,36,45,47,54,57,62,65,71,77,81,84,85,87,88];
+window.SORTEO_OCUPADOS=[3,7,8,13,14,17,19,21,22,23,26,27,28,29,34,36,45,47,54,57,62,65,71,72,77,81,84,85,87,88];
